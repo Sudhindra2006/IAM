@@ -143,7 +143,8 @@ Amazon S3 Read-only Access
 
 **Screenshot 6 – User Permissions Verification**
 
-<img width="1917" height="1050" alt="Screenshot 2026-12-14 111235" src="https://github.com/user-attachments/assets/9b013a0a-ad68-497d-8e86-a6e2de6bc1b7" />
+<img width="1917" height="1052" alt="image" src="https://github.com/user-attachments/assets/e8ce1c29-efb3-471a-883b-585b04dd67ef" />
+
 
 
 ### Step 7: Enable Console Access
